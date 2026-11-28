@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R2
+Baseline (no change),4878.6,6671.4,0.884
+Linear Regression,4929.6,6366.8,0.894
+Random Forest,5501.2,7475.3,0.854

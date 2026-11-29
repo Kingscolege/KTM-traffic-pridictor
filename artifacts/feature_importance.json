@@ -1,0 +1,12 @@
+{
+  "Linear Regression": {
+    "aadt_pcu": 0.0003,
+    "years_ahead": 0.9979,
+    "capacity_limit": 0.0018
+  },
+  "Random Forest": {
+    "aadt_pcu": 0.8528,
+    "years_ahead": 0.0247,
+    "capacity_limit": 0.1225
+  }
+}

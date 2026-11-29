@@ -1,0 +1,22 @@
+stop_id,stop_name,route_id,capacity_limit,Current PCU (2024/25),PCU 2025/26,Congestion 2025/26,PCU 2026/27,Congestion 2026/27,PCU 2027/28,Congestion 2027/28
+Balaju_Bypass_North,Balaju Bypass North,Ring Road Corridor,250,4798,6851.0,medium,8373.0,medium,9501.0,high
+Byasi_Chowk_North,Byasi Chowk North,Ratna Park - Lagankhel Corridor,250,5610,7453.0,medium,8819.0,medium,9831.0,high
+Chabahil_East,Chabahil East,Chabahil - Jorpati Corridor,900,34510,32323.0,medium,30703.0,medium,29502.0,medium
+Gangalal_Hospital_North,Gangalal Hospital North,Chabahil - Jorpati Corridor,500,29328,26359.0,high,24158.0,high,22527.0,high
+Gwarko_East,Gwarko East,Ratna Park - Lagankhel Corridor,900,35021,32702.0,high,30984.0,medium,29710.0,medium
+Hanumante_Bridge,Hanumante Bridge,Arniko Highway Corridor,900,29843,28865.0,medium,28139.0,medium,27602.0,medium
+Jorpati_North,Jorpati North,Chabahil - Jorpati Corridor,500,17807,17820.0,medium,17830.0,medium,17837.0,medium
+Kalanki,Kalanki,Ring Road Corridor,2500,53030,54546.0,medium,55670.0,medium,56502.0,medium
+Kharipati,Kharipati,Arniko Highway Corridor,250,9076,10022.0,high,10723.0,high,11242.0,high
+Manohara_Bridge,Manohara Bridge,Arniko Highway Corridor,2500,75453,71164.0,medium,67986.0,medium,65630.0,medium
+Nagdhunga,Nagdhunga,Tribhuvan Rajpath Corridor,250,16377,15433.0,high,14733.0,high,14214.0,high
+Ring_Road_Balkhu_East,Ring Road (Balkhu East),Ring Road Corridor,900,42638,38347.0,high,35167.0,high,32811.0,high
+Ring_Road_Banasthali,Ring Road (Banasthali),Ring Road Corridor,1500,48980,46234.0,medium,44199.0,medium,42690.0,medium
+Ring_Road_Manohara_Bridge,Ring Road (Manohara Bridge),Ring Road Corridor,1500,44308,42771.0,medium,41632.0,medium,40788.0,medium
+Ring_Road_Narayan_Gopal_Chowk,Ring Road (Narayan Gopal Chowk),Ring Road Corridor,2500,53170,54650.0,medium,55747.0,medium,56559.0,medium
+Ring_Road_Sinamangal,Ring Road (Sinamangal),Ring Road Corridor,2500,49091,51627.0,medium,53506.0,medium,54899.0,medium
+Satdobato_Junction_South,Satdobato Junction South,Ratna Park - Lagankhel Corridor,1500,42779,41638.0,medium,40793.0,medium,40166.0,medium
+Satdobato_North,Satdobato North,Ratna Park - Lagankhel Corridor,1500,48833,46125.0,medium,44118.0,medium,42630.0,medium
+Satdobato_South_Chapagaun,Satdobato South (Chapagaun),Ratna Park - Lagankhel Corridor,500,27821,25242.0,high,23330.0,high,21914.0,high
+T_U_Gate,T.U. Gate,Kathmandu Valley Corridor,500,19689,19215.0,high,18864.0,high,18603.0,high
+Taudaha,Taudaha,Tribhuvan Rajpath Corridor,250,10684,11213.0,high,11606.0,high,11897.0,high

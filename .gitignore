@@ -1,0 +1,28 @@
+# Environment & Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Experiment Trackers & Runs (as required by rubric)
+mlruns/
+mlflow.db
+.aim/
+wandb/
+
+# Testing & Quality
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Operating System & Editors
+.DS_Store
+.vscode/
+.idea/
+
+# Large raw data / temp dumps
+*.tmp
+*.log

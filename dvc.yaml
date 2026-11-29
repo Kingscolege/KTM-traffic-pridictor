@@ -1,0 +1,30 @@
+# DVC Pipeline Specification for Traffic Forecasting
+stages:
+  train:
+    cmd: uv run python src/train.py
+    deps:
+      - data/raw/dor_traffic_demand.csv
+      - data/raw/dor_traffic_stops.csv
+      - src/config.py
+      - src/data.py
+      - src/features.py
+      - src/train.py
+    outs:
+      - models/model.joblib
+      - models/model.json
+      - data/processed/train.csv
+      - data/processed/test.csv
+      - data/processed/forecast.csv
+    metrics:
+      - artifacts/model_comparison.csv:
+          cache: false
+
+  drift:
+    cmd: uv run python src/drift_monitor.py
+    deps:
+      - src/data.py
+      - src/drift_monitor.py
+      - models/model.joblib
+    outs:
+      - artifacts/drift_report.html
+      - artifacts/drift_summary.json

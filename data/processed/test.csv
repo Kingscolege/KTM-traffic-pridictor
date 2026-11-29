@@ -1,0 +1,43 @@
+stop_id,year,aadt,aadt_excluding_mc,aadt_pcu,demand,stop_name,route_id,capacity_limit,latitude,longitude,years_ahead,next_pcu
+Balaju_Bypass_North,2021,21112,4177,14149,590,Balaju Bypass North,Ring Road Corridor,250,27.7325,85.3055,1.0,13776.0
+Balaju_Bypass_North,2022,19091,4450,13776,574,Balaju Bypass North,Ring Road Corridor,250,27.7325,85.3055,2.0,4798.0
+Byasi_Chowk_North,2021,8949,1975,6380,266,Byasi Chowk North,Ratna Park - Lagankhel Corridor,250,27.686,85.3085,1.0,5749.0
+Byasi_Chowk_North,2022,8173,1765,5749,240,Byasi Chowk North,Ratna Park - Lagankhel Corridor,250,27.686,85.3085,2.0,5610.0
+Chabahil_East,2021,47610,13383,35692,1487,Chabahil East,Chabahil - Jorpati Corridor,900,27.7185,85.3465,1.0,31505.0
+Chabahil_East,2022,42955,11606,31505,1313,Chabahil East,Chabahil - Jorpati Corridor,900,27.7185,85.3465,2.0,34510.0
+Gangalal_Hospital_North,2021,38052,13942,28416,1184,Gangalal Hospital North,Chabahil - Jorpati Corridor,500,27.717,85.3445,1.0,31523.0
+Gangalal_Hospital_North,2022,43431,14182,31523,1313,Gangalal Hospital North,Chabahil - Jorpati Corridor,500,27.717,85.3445,2.0,29328.0
+Gwarko_East,2021,66175,13596,42514,1771,Gwarko East,Ratna Park - Lagankhel Corridor,900,27.6802,85.341,1.0,38088.0
+Gwarko_East,2022,59529,12162,38088,1587,Gwarko East,Ratna Park - Lagankhel Corridor,900,27.6802,85.341,2.0,35021.0
+Hanumante_Bridge,2021,43529,18732,42274,1761,Hanumante Bridge,Arniko Highway Corridor,900,27.6739,85.412,1.0,37508.0
+Hanumante_Bridge,2022,38118,15850,37508,1563,Hanumante Bridge,Arniko Highway Corridor,900,27.6739,85.412,2.0,29843.0
+Jorpati_North,2021,17220,5348,13668,570,Jorpati North,Chabahil - Jorpati Corridor,500,27.734,85.374,1.0,16117.0
+Jorpati_North,2022,23034,5501,16117,672,Jorpati North,Chabahil - Jorpati Corridor,500,27.734,85.374,2.0,17807.0
+Kalanki,2021,48668,21831,46009,1917,Kalanki,Ring Road Corridor,2500,27.6931,85.2806,1.0,57759.0
+Kalanki,2022,67292,28014,57759,2407,Kalanki,Ring Road Corridor,2500,27.6931,85.2806,2.0,53030.0
+Kharipati,2021,21825,4850,15304,638,Kharipati,Arniko Highway Corridor,250,27.6719,85.409,1.0,12438.0
+Kharipati,2022,17851,4250,12438,518,Kharipati,Arniko Highway Corridor,250,27.6719,85.409,2.0,9076.0
+Manohara_Bridge,2021,119096,37587,93868,3911,Manohara Bridge,Arniko Highway Corridor,2500,27.71,85.369,1.0,84666.0
+Manohara_Bridge,2022,111445,32858,84666,3528,Manohara Bridge,Arniko Highway Corridor,2500,27.71,85.369,2.0,75453.0
+Nagdhunga,2021,13662,10313,25837,1077,Nagdhunga,Tribhuvan Rajpath Corridor,250,27.692,85.232,1.0,21370.0
+Nagdhunga,2022,11490,8898,21370,890,Nagdhunga,Tribhuvan Rajpath Corridor,250,27.692,85.232,2.0,16377.0
+Ring_Road_Balkhu_East,2021,56466,22871,49612,2067,Ring Road (Balkhu East),Ring Road Corridor,900,27.6766,85.283,1.0,48922.0
+Ring_Road_Balkhu_East,2022,58604,22240,48922,2038,Ring Road (Balkhu East),Ring Road Corridor,900,27.6766,85.283,2.0,42638.0
+Ring_Road_Banasthali,2021,54982,22526,51425,2143,Ring Road (Banasthali),Ring Road Corridor,1500,27.726,85.2985,1.0,41147.0
+Ring_Road_Banasthali,2022,43679,17340,41147,1714,Ring Road (Banasthali),Ring Road Corridor,1500,27.726,85.2985,2.0,48980.0
+Ring_Road_Manohara_Bridge,2021,103215,29857,80223,3343,Ring Road (Manohara Bridge),Ring Road Corridor,1500,27.7045,85.3715,1.0,66419.0
+Ring_Road_Manohara_Bridge,2022,86260,27498,66419,2767,Ring Road (Manohara Bridge),Ring Road Corridor,1500,27.7045,85.3715,2.0,44308.0
+Ring_Road_Narayan_Gopal_Chowk,2021,71490,23990,57873,2411,Ring Road (Narayan Gopal Chowk),Ring Road Corridor,2500,27.741,85.333,1.0,56923.0
+Ring_Road_Narayan_Gopal_Chowk,2022,69233,25825,56923,2372,Ring Road (Narayan Gopal Chowk),Ring Road Corridor,2500,27.741,85.333,2.0,53170.0
+Ring_Road_Sinamangal,2021,59139,23424,49605,2067,Ring Road (Sinamangal),Ring Road Corridor,2500,27.6988,85.3541,1.0,49978.0
+Ring_Road_Sinamangal,2022,60578,24192,49978,2082,Ring Road (Sinamangal),Ring Road Corridor,2500,27.6988,85.3541,2.0,49091.0
+Satdobato_Junction_South,2021,40471,16177,31802,1325,Satdobato Junction South,Ratna Park - Lagankhel Corridor,1500,27.668,85.33,1.0,42811.0
+Satdobato_Junction_South,2022,59150,18339,42811,1784,Satdobato Junction South,Ratna Park - Lagankhel Corridor,1500,27.668,85.33,2.0,42779.0
+Satdobato_North,2021,78318,28301,64965,2707,Satdobato North,Ratna Park - Lagankhel Corridor,1500,27.6578,85.3241,1.0,56228.0
+Satdobato_North,2022,63251,27412,56228,2343,Satdobato North,Ratna Park - Lagankhel Corridor,1500,27.6578,85.3241,2.0,48833.0
+Satdobato_South_Chapagaun,2021,27099,7315,18562,773,Satdobato South (Chapagaun),Ratna Park - Lagankhel Corridor,500,27.638,85.333,1.0,19318.0
+Satdobato_South_Chapagaun,2022,29443,7372,19318,805,Satdobato South (Chapagaun),Ratna Park - Lagankhel Corridor,500,27.638,85.333,2.0,27821.0
+T_U_Gate,2021,23526,9016,19634,818,T.U. Gate,Kathmandu Valley Corridor,500,27.716,85.319,1.0,18794.0
+T_U_Gate,2022,23192,8125,18794,783,T.U. Gate,Kathmandu Valley Corridor,500,27.716,85.319,2.0,19689.0
+Taudaha,2021,11150,4329,9047,377,Taudaha,Tribhuvan Rajpath Corridor,250,27.635,85.2925,1.0,8609.0
+Taudaha,2022,11162,3415,8609,359,Taudaha,Tribhuvan Rajpath Corridor,250,27.635,85.2925,2.0,10684.0

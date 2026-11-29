@@ -1,0 +1,148 @@
+stop_id,year,aadt_pcu,stop_name,capacity_limit,years_ahead,next_pcu
+Balaju_Bypass_North,2011,10174,Balaju Bypass North,250,1.0,14032.0
+Balaju_Bypass_North,2012,14032,Balaju Bypass North,250,2.0,17401.0
+Balaju_Bypass_North,2014,17401,Balaju Bypass North,250,1.0,21424.0
+Balaju_Bypass_North,2015,21424,Balaju Bypass North,250,1.0,6006.0
+Balaju_Bypass_North,2016,6006,Balaju Bypass North,250,2.0,22711.0
+Balaju_Bypass_North,2018,22711,Balaju Bypass North,250,2.0,12649.0
+Balaju_Bypass_North,2020,12649,Balaju Bypass North,250,1.0,14149.0
+Byasi_Chowk_North,2011,8623,Byasi Chowk North,250,1.0,8007.0
+Byasi_Chowk_North,2012,8007,Byasi Chowk North,250,2.0,2021.0
+Byasi_Chowk_North,2014,2021,Byasi Chowk North,250,1.0,4526.0
+Byasi_Chowk_North,2015,4526,Byasi Chowk North,250,1.0,3443.0
+Byasi_Chowk_North,2016,3443,Byasi Chowk North,250,2.0,3784.0
+Byasi_Chowk_North,2018,3784,Byasi Chowk North,250,2.0,6117.0
+Byasi_Chowk_North,2020,6117,Byasi Chowk North,250,1.0,6380.0
+Chabahil_East,2011,14826,Chabahil East,900,1.0,11923.0
+Chabahil_East,2012,11923,Chabahil East,900,2.0,43237.0
+Chabahil_East,2014,43237,Chabahil East,900,1.0,42256.0
+Chabahil_East,2015,42256,Chabahil East,900,1.0,38090.0
+Chabahil_East,2016,38090,Chabahil East,900,2.0,49075.0
+Chabahil_East,2018,49075,Chabahil East,900,2.0,35476.0
+Chabahil_East,2020,35476,Chabahil East,900,1.0,35692.0
+Gangalal_Hospital_North,2011,17550,Gangalal Hospital North,500,1.0,13689.0
+Gangalal_Hospital_North,2012,13689,Gangalal Hospital North,500,2.0,19950.0
+Gangalal_Hospital_North,2014,19950,Gangalal Hospital North,500,1.0,34470.0
+Gangalal_Hospital_North,2015,34470,Gangalal Hospital North,500,1.0,22695.0
+Gangalal_Hospital_North,2016,22695,Gangalal Hospital North,500,2.0,39211.0
+Gangalal_Hospital_North,2018,39211,Gangalal Hospital North,500,2.0,31595.0
+Gangalal_Hospital_North,2020,31595,Gangalal Hospital North,500,1.0,28416.0
+Gwarko_East,2011,12620,Gwarko East,900,1.0,15365.0
+Gwarko_East,2012,15365,Gwarko East,900,2.0,15782.0
+Gwarko_East,2014,15782,Gwarko East,900,1.0,23393.0
+Gwarko_East,2015,23393,Gwarko East,900,1.0,23747.0
+Gwarko_East,2016,23747,Gwarko East,900,2.0,38289.0
+Gwarko_East,2018,38289,Gwarko East,900,2.0,36497.0
+Gwarko_East,2020,36497,Gwarko East,900,1.0,42514.0
+Hanumante_Bridge,2011,14248,Hanumante Bridge,900,1.0,17259.0
+Hanumante_Bridge,2012,17259,Hanumante Bridge,900,2.0,27836.0
+Hanumante_Bridge,2014,27836,Hanumante Bridge,900,1.0,33743.0
+Hanumante_Bridge,2015,33743,Hanumante Bridge,900,1.0,23038.0
+Hanumante_Bridge,2016,23038,Hanumante Bridge,900,2.0,54213.0
+Hanumante_Bridge,2018,54213,Hanumante Bridge,900,2.0,39046.0
+Hanumante_Bridge,2020,39046,Hanumante Bridge,900,1.0,42274.0
+Jorpati_North,2011,7158,Jorpati North,500,1.0,5254.0
+Jorpati_North,2012,5254,Jorpati North,500,2.0,9518.0
+Jorpati_North,2014,9518,Jorpati North,500,1.0,7676.0
+Jorpati_North,2015,7676,Jorpati North,500,1.0,11061.0
+Jorpati_North,2016,11061,Jorpati North,500,2.0,10126.0
+Jorpati_North,2018,10126,Jorpati North,500,2.0,8216.0
+Jorpati_North,2020,8216,Jorpati North,500,1.0,13668.0
+Kalanki,2011,31293,Kalanki,2500,1.0,27729.0
+Kalanki,2012,27729,Kalanki,2500,2.0,25603.0
+Kalanki,2014,25603,Kalanki,2500,1.0,29861.0
+Kalanki,2015,29861,Kalanki,2500,1.0,25165.0
+Kalanki,2016,25165,Kalanki,2500,2.0,35485.0
+Kalanki,2018,35485,Kalanki,2500,2.0,54720.0
+Kalanki,2020,54720,Kalanki,2500,1.0,46009.0
+Kharipati,2011,5272,Kharipati,250,1.0,3148.0
+Kharipati,2012,3148,Kharipati,250,2.0,3238.0
+Kharipati,2014,3238,Kharipati,250,1.0,3490.0
+Kharipati,2015,3490,Kharipati,250,1.0,4638.0
+Kharipati,2016,4638,Kharipati,250,2.0,7820.0
+Kharipati,2018,7820,Kharipati,250,2.0,14025.0
+Kharipati,2020,14025,Kharipati,250,1.0,15304.0
+Manohara_Bridge,2011,39004,Manohara Bridge,2500,1.0,41610.0
+Manohara_Bridge,2012,41610,Manohara Bridge,2500,2.0,59584.0
+Manohara_Bridge,2014,59584,Manohara Bridge,2500,1.0,56098.0
+Manohara_Bridge,2015,56098,Manohara Bridge,2500,1.0,75155.0
+Manohara_Bridge,2016,75155,Manohara Bridge,2500,2.0,90582.0
+Manohara_Bridge,2018,90582,Manohara Bridge,2500,2.0,102251.0
+Manohara_Bridge,2020,102251,Manohara Bridge,2500,1.0,93868.0
+Nagdhunga,2011,20497,Nagdhunga,250,1.0,15926.0
+Nagdhunga,2012,15926,Nagdhunga,250,2.0,16017.0
+Nagdhunga,2014,16017,Nagdhunga,250,1.0,22096.0
+Nagdhunga,2015,22096,Nagdhunga,250,1.0,22132.0
+Nagdhunga,2016,22132,Nagdhunga,250,2.0,26733.0
+Nagdhunga,2018,26733,Nagdhunga,250,2.0,24898.0
+Nagdhunga,2020,24898,Nagdhunga,250,1.0,25837.0
+Ring_Road_Balkhu_East,2011,46786,Ring Road (Balkhu East),900,1.0,42035.0
+Ring_Road_Balkhu_East,2012,42035,Ring Road (Balkhu East),900,2.0,40142.0
+Ring_Road_Balkhu_East,2014,40142,Ring Road (Balkhu East),900,1.0,38261.0
+Ring_Road_Balkhu_East,2015,38261,Ring Road (Balkhu East),900,1.0,27110.0
+Ring_Road_Balkhu_East,2016,27110,Ring Road (Balkhu East),900,2.0,46869.0
+Ring_Road_Balkhu_East,2018,46869,Ring Road (Balkhu East),900,2.0,55531.0
+Ring_Road_Balkhu_East,2020,55531,Ring Road (Balkhu East),900,1.0,49612.0
+Ring_Road_Banasthali,2011,25841,Ring Road (Banasthali),1500,1.0,31811.0
+Ring_Road_Banasthali,2012,31811,Ring Road (Banasthali),1500,2.0,24563.0
+Ring_Road_Banasthali,2014,24563,Ring Road (Banasthali),1500,1.0,33466.0
+Ring_Road_Banasthali,2015,33466,Ring Road (Banasthali),1500,1.0,39722.0
+Ring_Road_Banasthali,2016,39722,Ring Road (Banasthali),1500,2.0,58512.0
+Ring_Road_Banasthali,2018,58512,Ring Road (Banasthali),1500,2.0,47569.0
+Ring_Road_Banasthali,2020,47569,Ring Road (Banasthali),1500,1.0,51425.0
+Ring_Road_Manohara_Bridge,2011,39432,Ring Road (Manohara Bridge),1500,1.0,35678.0
+Ring_Road_Manohara_Bridge,2012,35678,Ring Road (Manohara Bridge),1500,2.0,35719.0
+Ring_Road_Manohara_Bridge,2014,35719,Ring Road (Manohara Bridge),1500,1.0,32788.0
+Ring_Road_Manohara_Bridge,2015,32788,Ring Road (Manohara Bridge),1500,1.0,28743.0
+Ring_Road_Manohara_Bridge,2016,28743,Ring Road (Manohara Bridge),1500,2.0,59518.0
+Ring_Road_Manohara_Bridge,2018,59518,Ring Road (Manohara Bridge),1500,2.0,67732.0
+Ring_Road_Manohara_Bridge,2020,67732,Ring Road (Manohara Bridge),1500,1.0,80223.0
+Ring_Road_Narayan_Gopal_Chowk,2011,36402,Ring Road (Narayan Gopal Chowk),2500,1.0,33598.0
+Ring_Road_Narayan_Gopal_Chowk,2012,33598,Ring Road (Narayan Gopal Chowk),2500,2.0,39798.0
+Ring_Road_Narayan_Gopal_Chowk,2014,39798,Ring Road (Narayan Gopal Chowk),2500,1.0,27947.0
+Ring_Road_Narayan_Gopal_Chowk,2015,27947,Ring Road (Narayan Gopal Chowk),2500,1.0,37613.0
+Ring_Road_Narayan_Gopal_Chowk,2016,37613,Ring Road (Narayan Gopal Chowk),2500,2.0,71815.0
+Ring_Road_Narayan_Gopal_Chowk,2018,71815,Ring Road (Narayan Gopal Chowk),2500,2.0,48454.0
+Ring_Road_Narayan_Gopal_Chowk,2020,48454,Ring Road (Narayan Gopal Chowk),2500,1.0,57873.0
+Ring_Road_Sinamangal,2011,31979,Ring Road (Sinamangal),2500,1.0,29869.0
+Ring_Road_Sinamangal,2012,29869,Ring Road (Sinamangal),2500,2.0,33392.0
+Ring_Road_Sinamangal,2014,33392,Ring Road (Sinamangal),2500,1.0,33512.0
+Ring_Road_Sinamangal,2015,33512,Ring Road (Sinamangal),2500,1.0,42260.0
+Ring_Road_Sinamangal,2016,42260,Ring Road (Sinamangal),2500,2.0,65015.0
+Ring_Road_Sinamangal,2018,65015,Ring Road (Sinamangal),2500,2.0,46340.0
+Ring_Road_Sinamangal,2020,46340,Ring Road (Sinamangal),2500,1.0,49605.0
+Satdobato_Junction_South,2011,19075,Satdobato Junction South,1500,1.0,20159.0
+Satdobato_Junction_South,2012,20159,Satdobato Junction South,1500,2.0,17218.0
+Satdobato_Junction_South,2014,17218,Satdobato Junction South,1500,1.0,28879.0
+Satdobato_Junction_South,2015,28879,Satdobato Junction South,1500,1.0,19092.0
+Satdobato_Junction_South,2016,19092,Satdobato Junction South,1500,2.0,34380.0
+Satdobato_Junction_South,2018,34380,Satdobato Junction South,1500,2.0,42079.0
+Satdobato_Junction_South,2020,42079,Satdobato Junction South,1500,1.0,31802.0
+Satdobato_North,2011,30077,Satdobato North,1500,1.0,28368.0
+Satdobato_North,2012,28368,Satdobato North,1500,2.0,27663.0
+Satdobato_North,2014,27663,Satdobato North,1500,1.0,42192.0
+Satdobato_North,2015,42192,Satdobato North,1500,1.0,27691.0
+Satdobato_North,2016,27691,Satdobato North,1500,2.0,56555.0
+Satdobato_North,2018,56555,Satdobato North,1500,2.0,55180.0
+Satdobato_North,2020,55180,Satdobato North,1500,1.0,64965.0
+Satdobato_South_Chapagaun,2011,4348,Satdobato South (Chapagaun),500,1.0,16313.0
+Satdobato_South_Chapagaun,2012,16313,Satdobato South (Chapagaun),500,2.0,9981.0
+Satdobato_South_Chapagaun,2014,9981,Satdobato South (Chapagaun),500,1.0,16083.0
+Satdobato_South_Chapagaun,2015,16083,Satdobato South (Chapagaun),500,1.0,9583.0
+Satdobato_South_Chapagaun,2016,9583,Satdobato South (Chapagaun),500,2.0,20333.0
+Satdobato_South_Chapagaun,2018,20333,Satdobato South (Chapagaun),500,2.0,20718.0
+Satdobato_South_Chapagaun,2020,20718,Satdobato South (Chapagaun),500,1.0,18562.0
+T_U_Gate,2011,17914,T.U. Gate,500,1.0,16051.0
+T_U_Gate,2012,16051,T.U. Gate,500,2.0,13466.0
+T_U_Gate,2014,13466,T.U. Gate,500,1.0,12181.0
+T_U_Gate,2015,12181,T.U. Gate,500,1.0,18709.0
+T_U_Gate,2016,18709,T.U. Gate,500,2.0,21585.0
+T_U_Gate,2018,21585,T.U. Gate,500,2.0,19723.0
+T_U_Gate,2020,19723,T.U. Gate,500,1.0,19634.0
+Taudaha,2011,4586,Taudaha,250,1.0,27110.0
+Taudaha,2012,27110,Taudaha,250,2.0,5142.0
+Taudaha,2014,5142,Taudaha,250,1.0,4354.0
+Taudaha,2015,4354,Taudaha,250,1.0,6305.0
+Taudaha,2016,6305,Taudaha,250,2.0,9507.0
+Taudaha,2018,9507,Taudaha,250,2.0,8445.0
+Taudaha,2020,8445,Taudaha,250,1.0,9047.0

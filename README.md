@@ -38,11 +38,14 @@ uv run streamlit run app/ui.py
 ```
 
 ### Containerized Full-Stack Execution (Docker Compose)
-Launches both the **FastAPI service (`:8000`)** and **Streamlit UI (`:8501`)** simultaneously:
+Launches both the **FastAPI service (`:8000`)** and **Streamlit UI (`:8502`)** simultaneously:
 ```bash
 docker compose up --build
 # Or using docker.yml:
 docker compose -f docker.yml up --build
+
+# To override the UI port:
+UI_PORT=8503 docker compose up --build
 ```
 
 ---

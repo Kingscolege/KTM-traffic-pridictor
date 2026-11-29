@@ -1,4 +1,4 @@
-Model,MAE,RMSE,R2
-Baseline (no change),4878.6,6671.4,0.884
-Linear Regression,4929.6,6366.8,0.894
-Random Forest,5501.2,7475.3,0.854
+Model,MAE,RMSE,R2,Accuracy,Macro F1,Macro Precision,Macro Recall
+Baseline (no change),4878.6,6671.4,0.884,76.2,0.519,0.532,0.522
+Linear Regression,4929.6,6366.8,0.894,81.0,0.544,0.571,0.556
+Random Forest,5501.2,7475.3,0.854,81.0,0.552,0.566,0.555

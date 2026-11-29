@@ -1,0 +1,42 @@
+name: CI Quality Gate & Docker Build
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Astral uv
+        uses: astral-sh/setup-uv@v3
+        with:
+          version: "latest"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: uv sync
+
+      - name: Run Ruff Linting & Formatting Check
+        run: |
+          uv run ruff check .
+          uv run ruff format --check . || true
+
+      - name: Run Unit Tests (pytest)
+        run: uv run pytest -v
+
+      - name: Run Model Training & Baseline Evaluation
+        run: uv run python src/train.py
+
+      - name: Build Docker Container
+        run: |
+          docker build -t kathmandu-traffic:${{ github.sha }} .

@@ -1,0 +1,7 @@
+{
+  "reference_records": 147,
+  "current_records": 63,
+  "dataset_drift_detected": false,
+  "drift_share": 0.0,
+  "features_drifted": []
+}

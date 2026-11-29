@@ -1,0 +1,55 @@
+{
+  "model_type": "linear",
+  "features": [
+    "aadt_pcu",
+    "years_ahead",
+    "capacity_limit"
+  ],
+  "random_state": 42,
+  "saved_at": "2026-11-29T03:16:41.515274+00:00",
+  "feature_importances": {
+    "aadt_pcu": 0.0003,
+    "years_ahead": 0.9979,
+    "capacity_limit": 0.0018
+  },
+  "description": "Kathmandu Valley Production Traffic Forecast Pipeline",
+  "n_samples": 189,
+  "target": "next_pcu",
+  "benchmark_metrics": [
+    {
+      "Model": "Baseline (no change)",
+      "MAE": 4878.6,
+      "RMSE": 6671.4,
+      "R2": 0.884,
+      "Accuracy": 76.2,
+      "Macro F1": 0.519,
+      "Macro Precision": 0.532,
+      "Macro Recall": 0.522
+    },
+    {
+      "Model": "Linear Regression",
+      "MAE": 4929.6,
+      "RMSE": 6366.8,
+      "R2": 0.894,
+      "Accuracy": 81.0,
+      "Macro F1": 0.544,
+      "Macro Precision": 0.571,
+      "Macro Recall": 0.556
+    },
+    {
+      "Model": "Random Forest",
+      "MAE": 5501.2,
+      "RMSE": 7475.3,
+      "R2": 0.854,
+      "Accuracy": 81.0,
+      "Macro F1": 0.552,
+      "Macro Precision": 0.566,
+      "Macro Recall": 0.555
+    }
+  ],
+  "institutional_decision": {
+    "name": "FY 2026/27 Capital Infrastructure Prioritization",
+    "owner": "Director General, Department of Roads (DoR)",
+    "decision_point": "Pre-Budget Review Gateway (Baishakh/May 2026)"
+  }
+}

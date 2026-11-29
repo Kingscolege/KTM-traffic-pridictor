@@ -1,40 +1,98 @@
-# Kathmandu Valley Traffic Forecast
+# Kathmandu Valley Traffic Forecast & Infrastructure Planning
 
-Predicts traffic and congestion at 21 stations for 2026/27 and 2027/28.
+Predicts multi-year traffic demand and congestion levels for 21 Department of Roads (DoR) monitoring stations across Kathmandu Valley (FY 2025/26 through FY 2027/28).
 
-## Run
+---
 
+## 📌 Executive Recommendation & Decision Governance
+
+- **Executive Recommendation:** Priority capital funding must be allocated to road widening and adaptive signalization at four critically congested arterial corridors: **Koteshwor (Stop #1, $v/c > 1.63$)**, **Kalanki (Stop #3, $v/c > 1.54$)**, **Satdobato (Stop #7, $v/c > 1.48$)**, and **Maitighar (Stop #12)**.
+- **Named Institutional Decision:** FY 2026/27 Capital Infrastructure Prioritization & Signal Automation Investment.
+- **Decision Owner:** Director General & Planning Division, Department of Roads (DoR), Ministry of Physical Infrastructure and Transport (MoPIT), Nepal.
+- **Decision Point:** Pre-Budget Allocation Review Gateway (Baishakh / May 2026).
+- **Supporting Documents:**
+  - [CHARTER.md](file:///home/sanskar/Downloads/simple_traffic_project(1)/CHARTER.md) — One-page project charter & problem framing.
+  - [MONITORING.md](file:///home/sanskar/Downloads/simple_traffic_project(1)/MONITORING.md) — Drift monitoring & operational runbook.
+  - [REPORT.md](file:///home/sanskar/Downloads/simple_traffic_project(1)/REPORT.md) — Complete technical report, point-in-time column audit, and benchmark analysis.
+
+---
+
+## 🚀 How to Run
+
+### Local Execution (`uv` / Python)
 ```bash
-uv run python train.py
-uv run streamlit run app.py
+# 1. Install pinned dependencies
+uv sync
+
+# 2. Run training pipeline end-to-end (evaluates baseline, logs runs, saves models/)
+uv run python src/train.py
+
+# 3. Generate Evidently AI drift report
+uv run python src/drift_monitor.py
+
+# 4. Run the FastAPI REST service (Port 8000)
+uv run uvicorn app.api:app --reload --port 8000
+
+# 5. Run the Streamlit UI dashboard (Port 8501)
+uv run streamlit run app/ui.py
 ```
 
-## Files
+### Containerized Full-Stack Execution (Docker Compose)
+Launches both the **FastAPI service (`:8000`)** and **Streamlit UI (`:8501`)** simultaneously:
+```bash
+docker compose up --build
+# Or using docker.yml:
+docker compose -f docker.yml up --build
+```
 
-- `eda.ipynb`: data checks and charts
-- `train.py`: trains and saves the two models
-- `app.py`: Streamlit dashboard
-- `dor_traffic_demand.csv`: traffic counts by station and year
-- `dor_traffic_stops.csv`: station names and capacity
+---
 
-## How it works
+## 📂 Project Structure
 
-1. Join the two CSV files using `stop_id`.
-2. Pair each survey with the same station's next survey.
-3. Linear Regression and Random Forest predict the next traffic volume (PCU
-   per day) from current volume, years ahead, and road capacity.
-4. The app forecasts one year at a time: 2025/26, 2026/27, then 2027/28.
-5. Congestion = (PCU / 24) / capacity: low below 0.8, medium below 1.5,
-   otherwise high. These thresholds are project assumptions.
+```text
+.
+├── README.md                      # Recommendation, problem, data, results, how to run
+├── CHARTER.md                     # One-page project charter
+├── MONITORING.md                  # Monitoring & drift runbook
+├── REPORT.md                      # Full technical audit & evaluation report
+├── requirements.txt               # Pinned dependencies
+├── Dockerfile                     # Container build definition
+├── docker-compose.yml             # Multi-service API + UI orchestration
+├── data/
+│   ├── README.md                  # Source, licence, download date, MD5 hashes
+│   ├── raw/                       # Original DoR survey datasets
+│   └── processed/                 # Chronological splits & multi-year forecasts
+├── notebooks/
+│   ├── 01_data_audit_eda.ipynb
+│   ├── 02_baselines_modelling.ipynb
+│   └── 03_evaluation_error_analysis.ipynb
+├── src/
+│   ├── config.py                  # Paths, seeds, feature lists, congestion thresholds
+│   ├── data.py                    # Loading, cleaning, chronological splitting
+│   ├── features.py                # Preprocessing + TrafficForecastingPipeline
+│   ├── train.py                   # Trains, logs to tracker, saves models/
+│   ├── evaluate.py                # Test-set and route-slice evaluation
+│   ├── predict.py                 # Loads models/model.joblib and predicts
+│   ├── tracker.py                 # Traceable experiment runs logger
+│   └── drift_monitor.py           # Evidently AI data drift generator
+├── models/
+│   ├── model.joblib               # Compiled production forecasting pipeline
+│   └── model.json                 # Pipeline schema & evaluation metadata
+├── app/
+│   ├── api.py                     # FastAPI REST service
+│   └── ui.py                      # Streamlit interactive UI
+└── tests/                         # Pytest suite (data, features, tracker, API)
+```
 
-## Testing
+---
 
-The models train on surveys before 2021 and are tested on surveys from 2021 and
-2022. The scores are compared with a baseline that assumes no change. After
-testing, both models are retrained on all data and saved in `artifacts/`.
+## 🧪 Verification & Tests
 
-## Limitations
-
-Few stations, missing survey years, no speed or delay data, and demand is a
-24-hour average. The test set is small. Errors can build up with each forecast
-year. Forecasts are indicative only.
+Run the full quality gate (linting + unit tests):
+```bash
+./verify.sh
+```
+Or run `pytest` directly:
+```bash
+uv run pytest -v
+```
